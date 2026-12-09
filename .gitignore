@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+
+# Jupyter / Colab notebooks (tidak dibutuhkan di server deployment)
+.ipynb_checkpoints/
+*.ipynb
+
+# Streamlit secrets & local cache
+.streamlit/secrets.toml
+.icg_cache/
+
+# OS & logs
+.DS_Store
+Thumbs.db
+*.log
